@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dreamweaver
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python flux_server.py --port=$PORT
+    envVars:
+      - key: HF_TOKEN
+        sync: false
+      - key: HF_HOME
+        value: /opt/render/project/huggingface_cache

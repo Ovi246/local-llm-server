@@ -1,0 +1,1 @@
+web: python flux_server.py --port=$PORT
